@@ -1,0 +1,37 @@
+services:
+  db:
+    image: mysql:8.0
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: mesa
+      MYSQL_USER: mesa
+      MYSQL_PASSWORD: mesa
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -umesa -pmesa --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: mysql+pymysql://mesa:mesa@db:3306/mesa?charset=utf8mb4
+    volumes:
+      - ./app:/code/app
+      - ./tests:/code/tests
+      - ./contract:/code/contract:ro
+      - ./legacy:/code/legacy:ro
+      - ./incidente:/code/incidente:ro
+    depends_on:
+      db:
+        condition: service_healthy

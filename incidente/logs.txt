@@ -1,0 +1,51 @@
+servicio: reservas-api-canary   región: us-east1   tráfico: 10%   horas en UTC (Lima = UTC-5)
+exportado de Cloud Logging, últimos 20 min, severidad >= DEFAULT
+
+2026-12-11T15:38:01.902Z  INFO     reservas-api-canary-00004-qcx  Starting new instance. Reason: AUTOSCALING - Instance started due to configured scaling factors (e.g. CPU utilization, request throughput, etc.) or no existing capacity for current traffic.
+2026-12-11T15:38:04.311Z  INFO     reservas-api-canary-00004-qcx  INFO:     Started server process [1]
+2026-12-11T15:38:04.312Z  INFO     reservas-api-canary-00004-qcx  INFO:     Waiting for application startup.
+2026-12-11T15:38:04.590Z  INFO     reservas-api-canary-00004-qcx  INFO:     Application startup complete.
+2026-12-11T15:38:04.601Z  INFO     reservas-api-canary-00004-qcx  INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+2026-12-11T15:38:05.017Z  INFO     reservas-api-canary-00004-qcx  Default STARTUP TCP probe succeeded after 1 attempt for container "app" on port 8080.
+2026-12-11T15:39:30.448Z  INFO     reservas-api-canary-00004-qcx  GET 200  15 B     3 ms      GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)  /health
+2026-12-11T15:41:12.087Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-11","cache":"miss","key":"reservas:2026-12-11","trace":"6f2a91c0d4"}
+2026-12-11T15:41:12.663Z  WARNING  reservas-api-canary-00004-qcx  {"msg":"slow_query","elapsed_ms":812,"sql":"SELECT Comensal.Id, Comensal.ReservaId, Comensal.Nombre, Comensal.Email, Comensal.Alergias FROM Comensal WHERE %s = Comensal.ReservaId","trace":"6f2a91c0d4"}
+2026-12-11T15:41:13.481Z  WARNING  reservas-api-canary-00004-qcx  {"msg":"slow_query","elapsed_ms":798,"sql":"SELECT Comensal.Id, Comensal.ReservaId, Comensal.Nombre, Comensal.Email, Comensal.Alergias FROM Comensal WHERE %s = Comensal.ReservaId","trace":"6f2a91c0d4"}
+2026-12-11T15:41:39.990Z  INFO     reservas-api-canary-00004-qcx  {"msg":"cache set","key":"reservas:2026-12-11","ttl":300,"trace":"6f2a91c0d4"}
+2026-12-11T15:41:39.994Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":102,"fecha":"2026-12-11","rows":34,"db_queries":37,"elapsed_ms":27902,"trace":"6f2a91c0d4"}
+2026-12-11T15:41:40.001Z  INFO     reservas-api-canary-00004-qcx  GET 200  11.5 KB  27.91 s   Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas?fecha=2026-12-11
+2026-12-11T15:42:18.540Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":101,"fecha":"2026-12-11","cache":"hit","key":"reservas:2026-12-11","trace":"a03be7712f"}
+2026-12-11T15:42:18.547Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":101,"fecha":"2026-12-11","rows":34,"db_queries":2,"elapsed_ms":7,"trace":"a03be7712f"}
+2026-12-11T15:42:18.549Z  INFO     reservas-api-canary-00004-qcx  GET 200  11.5 KB  9 ms      Libro/3.8.2 (Windows NT 10.0; Win64; x64) Chrome/131.0  /api/locales/101/reservas?fecha=2026-12-11
+2026-12-11T15:43:02.215Z  WARNING  reservas-api-canary-00004-qcx  {"msg":"auth.token_invalido","prefix":"tok_old_","motivo":"inactivo","trace":"0c55e1b902"}
+2026-12-11T15:43:02.218Z  WARNING  reservas-api-canary-00004-qcx  GET 401  26 B     4 ms      okhttp/4.12.0  /api/locales/101/reservas?fecha=2026-12-11
+2026-12-11T15:43:47.902Z  INFO     reservas-api-canary-00004-qcx  GET 404  22 B     2 ms      Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0  /favicon.ico
+2026-12-11T15:44:10.334Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":103,"fecha":"2026-12-12","cache":"miss","key":"reservas:2026-12-12","trace":"91d0e4ab37"}
+2026-12-11T15:44:10.351Z  INFO     reservas-api-canary-00004-qcx  {"msg":"cache set","key":"reservas:2026-12-12","ttl":300,"trace":"91d0e4ab37"}
+2026-12-11T15:44:10.353Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":103,"fecha":"2026-12-12","rows":0,"db_queries":3,"elapsed_ms":19,"trace":"91d0e4ab37"}
+2026-12-11T15:44:10.356Z  INFO     reservas-api-canary-00004-qcx  GET 200  84 B     22 ms     Mesa247App/5.12.0 (iPhone; iOS 18.1)  /api/locales/103/reservas?fecha=2026-12-12
+2026-12-11T15:45:30.447Z  INFO     reservas-api-canary-00004-qcx  GET 200  15 B     2 ms      GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)  /health
+2026-12-11T15:46:02.761Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-11","cache":"hit","key":"reservas:2026-12-11","trace":"e8a1f0c6b4"}
+2026-12-11T15:46:02.768Z  INFO     reservas-api-canary-00004-qcx  GET 200  11.5 KB  8 ms      Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas
+2026-12-11T15:47:05.119Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-11","cache":"miss","key":"reservas:2026-12-11","trace":"4b7d22e9a0"}
+2026-12-11T15:47:11.502Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-12","cache":"hit","key":"reservas:2026-12-12","trace":"c1f9038d5e"}
+2026-12-11T15:47:11.509Z  INFO     reservas-api-canary-00004-qcx  GET 200  84 B     9 ms      Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas?fecha=2026-12-12
+2026-12-11T15:47:34.584Z  INFO     reservas-api-canary-00004-qcx  {"msg":"cache set","key":"reservas:2026-12-11","ttl":300,"trace":"4b7d22e9a0"}
+2026-12-11T15:47:34.588Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":102,"fecha":"2026-12-11","rows":34,"db_queries":37,"elapsed_ms":29466,"trace":"4b7d22e9a0"}
+2026-12-11T15:47:34.592Z  INFO     reservas-api-canary-00004-qcx  GET 200  11.5 KB  29.47 s   Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas?fecha=2026-12-11
+2026-12-11T15:48:40.013Z  WARNING  reservas-api-canary-00004-qcx  {"msg":"db_pool","checked_out":5,"overflow":10,"waiting":3}
+2026-12-11T15:49:15.876Z  INFO     reservas-api-canary-00004-qcx  GET 200  942 B    41 ms     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15  /docs
+2026-12-11T15:51:30.448Z  INFO     reservas-api-canary-00004-qcx  GET 200  15 B     3 ms      GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)  /health
+2026-12-11T15:52:39.540Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":101,"fecha":"2026-12-11","cache":"miss","key":"reservas:2026-12-11","trace":"77ce0d1a26"}
+2026-12-11T15:52:39.556Z  INFO     reservas-api-canary-00004-qcx  {"msg":"cache set","key":"reservas:2026-12-11","ttl":300,"trace":"77ce0d1a26"}
+2026-12-11T15:52:39.558Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":101,"fecha":"2026-12-11","rows":0,"db_queries":3,"elapsed_ms":17,"trace":"77ce0d1a26"}
+2026-12-11T15:52:39.561Z  INFO     reservas-api-canary-00004-qcx  GET 200  75 B     21 ms     Libro/3.8.2 (Windows NT 10.0; Win64; x64) Chrome/131.0  /api/locales/101/reservas?fecha=2026-12-11
+2026-12-11T15:52:44.207Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-11","cache":"hit","key":"reservas:2026-12-11","trace":"d4e6b5a813"}
+2026-12-11T15:52:44.213Z  INFO     reservas-api-canary-00004-qcx  GET 200  75 B     7 ms      Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas?fecha=2026-12-11
+2026-12-11T15:53:58.031Z  INFO     reservas-api-canary-00004-qcx  GET 404  32 B     3 ms      Mesa247App/5.12.0 (Linux; Android 14)  /api/locales/999/reservas?fecha=2026-12-11
+2026-12-11T15:55:06.770Z  WARNING  reservas-api-canary-00004-qcx  Container memory usage 431 MiB of 512 MiB limit.
+2026-12-11T15:56:19.354Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar","local_id":102,"fecha":"2026-12-12","cache":"miss","key":"reservas:2026-12-12","trace":"2a8c47f0e1"}
+2026-12-11T15:56:48.927Z  INFO     reservas-api-canary-00004-qcx  {"msg":"cache set","key":"reservas:2026-12-12","ttl":300,"trace":"2a8c47f0e1"}
+2026-12-11T15:56:48.931Z  INFO     reservas-api-canary-00004-qcx  {"msg":"reservas.listar.ok","local_id":102,"fecha":"2026-12-12","rows":43,"db_queries":46,"elapsed_ms":29581,"trace":"2a8c47f0e1"}
+2026-12-11T15:56:48.935Z  INFO     reservas-api-canary-00004-qcx  GET 200  16.4 KB  29.58 s   Libro/3.8.2 (Android 13; SM-T225)  /api/locales/102/reservas?fecha=2026-12-12
+2026-12-11T15:57:30.448Z  INFO     reservas-api-canary-00004-qcx  GET 200  15 B     2 ms      GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)  /health

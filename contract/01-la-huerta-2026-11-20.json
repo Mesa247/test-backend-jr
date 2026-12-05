@@ -1,0 +1,22 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-20T10:42:17-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/101/reservas",
+    "query": {
+      "fecha": "2026-11-20"
+    },
+    "headers": {
+      "Authorization": "Bearer tok_lh_7Qm2pX9v"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"local\":\"La Huerta\",\"fecha\":\"2026-11-20\",\"total_reservas\":3,\"reservas\":[{\"id\":36955,\"hora\":\"12:45\",\"personas\":8,\"estado\":\"completada\",\"total\":\"400.00\",\"contacto\":{\"nombre\":\"Gabriela Urbina\",\"telefono\":\"+51907968926\"},\"local\":\"La Huerta\",\"comensales\":[{\"nombre\":\"Mart\\u00edn Medina\",\"email\":\"martin.medina13@example.com\",\"alergias\":null},{\"nombre\":\"V\\u00edctor Paredes\",\"email\":\"victor.paredes33@example.com\",\"alergias\":null},{\"nombre\":\"Luc\\u00eda Vargas\",\"email\":\"lucia.vargas74@example.com\",\"alergias\":null}]},{\"id\":6434,\"hora\":\"13:30\",\"personas\":1,\"estado\":\"completada\",\"total\":\"50.00\",\"contacto\":{\"nombre\":\"Mariana Valdivia\",\"telefono\":\"+51998365996\"},\"local\":\"La Huerta\",\"comensales\":[]},{\"id\":1407,\"hora\":\"14:45\",\"personas\":1,\"estado\":\"completada\",\"total\":\"0.00\",\"contacto\":{\"nombre\":\"Valeria C\\u00e1rdenas\",\"telefono\":\"+51963654386\"},\"local\":\"La Huerta\",\"comensales\":[]}]}"
+  }
+}

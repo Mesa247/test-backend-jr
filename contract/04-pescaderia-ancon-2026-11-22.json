@@ -1,0 +1,22 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-22T13:21:40-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/103/reservas",
+    "query": {
+      "fecha": "2026-11-22"
+    },
+    "headers": {
+      "Authorization": "Bearer tok_pa_Z6b3nY5e"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"fecha\":\"2026-11-22\",\"total_reservas\":3,\"reservas\":[{\"id\":6304,\"hora\":\"12:00\",\"personas\":3,\"estado\":\"cancelada\",\"total\":\"0.00\",\"contacto\":{\"nombre\":\"In\\u00e9s Mamani\",\"telefono\":\"+51966456268\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[{\"nombre\":\"Jorge Medina\",\"email\":\"jorge.medina22@example.com\",\"alergias\":null}]},{\"id\":27169,\"hora\":\"12:45\",\"personas\":1,\"estado\":\"cancelada\",\"total\":\"50.00\",\"contacto\":{\"nombre\":\"Camila Pacheco\",\"telefono\":\"+51977771869\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[]},{\"id\":4259,\"hora\":\"14:45\",\"personas\":6,\"estado\":\"completada\",\"total\":\"300.00\",\"contacto\":{\"nombre\":\"Rosa Medina\",\"telefono\":\"+51959244037\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[{\"nombre\":\"Gonzalo C\\u00e1rdenas\",\"email\":\"gonzalo.cardenas64@example.com\",\"alergias\":null},{\"nombre\":\"C\\u00e9sar Huam\\u00e1n\",\"email\":\"cesar.huaman83@example.com\",\"alergias\":null}]}]}"
+  }
+}

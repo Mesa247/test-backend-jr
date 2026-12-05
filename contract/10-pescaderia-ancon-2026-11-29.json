@@ -1,0 +1,22 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-29T18:12:09-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/103/reservas",
+    "query": {
+      "fecha": "2026-11-29"
+    },
+    "headers": {
+      "Authorization": "Bearer tok_lh_7Qm2pX9v"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"fecha\":\"2026-11-29\",\"total_reservas\":3,\"reservas\":[{\"id\":9847,\"hora\":\"13:00\",\"personas\":7,\"estado\":\"cancelada\",\"total\":\"350.00\",\"contacto\":{\"nombre\":\"Sebasti\\u00e1n Vargas\",\"telefono\":\"+51990164212\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[{\"nombre\":\"Karina Tapia\",\"email\":\"karina.tapia88@example.com\",\"alergias\":null},{\"nombre\":\"Noem\\u00ed Guti\\u00e9rrez\",\"email\":\"noemi.gutierrez18@example.com\",\"alergias\":null}]},{\"id\":22022,\"hora\":\"14:00\",\"personas\":7,\"estado\":\"cancelada\",\"total\":\"0.00\",\"contacto\":{\"nombre\":\"Fernando Pacheco\",\"telefono\":\"+51948900574\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[{\"nombre\":\"Carmen Pacheco\",\"email\":\"carmen.pacheco73@example.com\",\"alergias\":null},{\"nombre\":\"Wilmer Ram\\u00edrez\",\"email\":\"wilmer.ramirez60@example.com\",\"alergias\":null},{\"nombre\":\"Yolanda Vargas\",\"email\":\"yolanda.vargas11@example.com\",\"alergias\":\"gluten\"},{\"nombre\":\"Silvia Palomino\",\"email\":\"silvia.palomino1@example.com\",\"alergias\":null},{\"nombre\":\"Gonzalo Arriola\",\"email\":\"gonzalo.arriola60@example.com\",\"alergias\":\"lactosa\"}]},{\"id\":20994,\"hora\":\"19:00\",\"personas\":3,\"estado\":\"cancelada\",\"total\":\"150.00\",\"contacto\":{\"nombre\":\"Elena Rojas\",\"telefono\":\"+51978979017\"},\"local\":\"Pescader\\u00eda Anc\\u00f3n\",\"comensales\":[{\"nombre\":\"Luc\\u00eda Delgado\",\"email\":\"lucia.delgado52@example.com\",\"alergias\":null},{\"nombre\":\"Diego Ticona\",\"email\":\"diego.ticona97@example.com\",\"alergias\":null}]}]}"
+  }
+}
