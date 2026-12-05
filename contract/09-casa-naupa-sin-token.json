@@ -1,0 +1,20 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-25T09:49:36-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/102/reservas",
+    "query": {
+      "fecha": "2026-11-25"
+    },
+    "headers": {}
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"error\":\"No autorizado\"}"
+  }
+}

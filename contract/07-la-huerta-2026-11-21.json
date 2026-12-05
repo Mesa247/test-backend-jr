@@ -1,0 +1,22 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-24T16:03:51-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/101/reservas",
+    "query": {
+      "fecha": "2026-11-21"
+    },
+    "headers": {
+      "Authorization": "Bearer tok_lh_7Qm2pX9v"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"local\":\"La Huerta\",\"fecha\":\"2026-11-21\",\"total_reservas\":0,\"reservas\":[]}"
+  }
+}

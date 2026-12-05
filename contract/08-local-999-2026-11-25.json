@@ -1,0 +1,22 @@
+{
+  "captura": {
+    "fecha_hora": "2026-11-25T09:47:12-05:00"
+  },
+  "request": {
+    "method": "GET",
+    "path": "/api/locales/999/reservas",
+    "query": {
+      "fecha": "2026-11-25"
+    },
+    "headers": {
+      "Authorization": "Bearer tok_cn_K4r8sT1w"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body_raw": "{\"error\":\"Local no encontrado\"}"
+  }
+}
