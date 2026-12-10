@@ -1,3 +1,4 @@
+import time
 from datetime import date
 
 from fastapi import APIRouter, Depends, Header, HTTPException
@@ -8,6 +9,9 @@ from app.db import get_db
 from app.models import ApiToken, Local, Reserva
 
 router = APIRouter(prefix="/api")
+
+CACHE_TTL = 300
+_cache: dict[str, tuple[float, dict]] = {}
 
 ESTADOS = {
     1: "pendiente",
@@ -61,15 +65,22 @@ def listar_reservas(
     if not fecha:
         fecha = date.today().isoformat()
 
+    key = f"reservas:{fecha}"
+    hit = _cache.get(key)
+    if hit and time.time() - hit[0] < CACHE_TTL:
+        return hit[1]
+
     reservas = db.scalars(
         select(Reserva)
         .where(Reserva.LocalId == local_id, func.date(Reserva.Fecha) == fecha)
         .order_by(Reserva.Fecha)
     ).all()
 
-    return {
+    data = {
         "local": local.Nombre,
         "fecha": fecha,
         "total_reservas": len(reservas),
         "reservas": [serializar(r) for r in reservas],
     }
+    _cache[key] = (time.time(), data)
+    return data
